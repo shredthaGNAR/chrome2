@@ -1,0 +1,38 @@
+{
+    "sourceFile": "ff-nightly-default.code-workspace",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1762254881620,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1762256039066,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,8 @@\n   ],\n   \"settings\": {\n     \"workbench.colorCustomizations\": {\n       \"terminal.background\": \"#00000000\"\n-    }\n+    },\n+    \"CodeGPT.apiKey\": \"Anthropic\"\n   }\n }\n"
+                },
+                {
+                    "date": 1762256047119,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,7 @@\n   \"settings\": {\n     \"workbench.colorCustomizations\": {\n       \"terminal.background\": \"#00000000\"\n     },\n-    \"CodeGPT.apiKey\": \"Anthropic\"\n+    \"CodeGPT.apiKey\": \"Gemini CLI\"\n   }\n }\n"
+                },
+                {
+                    "date": 1762256055704,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,7 @@\n   \"settings\": {\n     \"workbench.colorCustomizations\": {\n       \"terminal.background\": \"#00000000\"\n     },\n-    \"CodeGPT.apiKey\": \"Gemini CLI\"\n+    \"CodeGPT.apiKey\": \"Ollama\"\n   }\n }\n"
+                },
+                {
+                    "date": 1762256072015,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,7 @@\n   \"settings\": {\n     \"workbench.colorCustomizations\": {\n       \"terminal.background\": \"#00000000\"\n     },\n-    \"CodeGPT.apiKey\": \"Google AI Studio\"\n+    \"CodeGPT.apiKey\": \"OpenAI\"\n   }\n }\n"
+                },
+                {
+                    "date": 1762256099154,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,7 @@\n   \"settings\": {\n     \"workbench.colorCustomizations\": {\n       \"terminal.background\": \"#00000000\"\n     },\n-    \"CodeGPT.apiKey\": \"OpenAI\"\n+    \"CodeGPT.apiKey\": \"Ollama\"\n   }\n }\n"
+                }
+            ],
+            "date": 1762254881620,
+            "name": "Commit-0",
+            "content": "{\n  \"folders\": [\n    {\n      \"path\": \".\"\n    }\n  ],\n  \"settings\": {\n    \"workbench.colorCustomizations\": {\n      \"terminal.background\": \"#00000000\"\n    }\n  }\n}\n"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "workbench.colorCustomizations": {
+      "terminal.background": "#00000000"
+    },
+    "CodeGPT.apiKey": "Byteplus"
+  }
+}
